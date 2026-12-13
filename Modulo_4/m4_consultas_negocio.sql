@@ -1,3 +1,5 @@
+-- Motor utilizado: MySQL
+USE Ventas_Tech_DB;
 -- CONSULTA 1: RESUMEN MENSUAL
 SELECT
 MONTH(fecha_venta) AS mes,
