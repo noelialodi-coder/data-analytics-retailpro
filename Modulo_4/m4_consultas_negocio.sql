@@ -1,15 +1,3 @@
-SELECT
-id_venta,
-cantidad,
-precio_unitario,
-cantidad*precio_unitario AS total_facturado
-FROM ventas; 
-SELECT
-SUM(cantidad*precio_unitario) AS total_facturado
-FROM ventas;
-SELECt
-COUNT(*)AS cantidad_pedidos
-FROM ventas;
 -- CONSULTA 1: RESUMEN MENSUAL
 SELECT
 MONTH(fecha_venta) AS mes,
