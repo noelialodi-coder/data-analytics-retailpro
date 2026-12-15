@@ -1,21 +1,4 @@
 -- MODULO 5: CONSULTA 1 - VISTA BASE DEL PROYECTO (INNER JOIN)
-SELECT *
-FROM ventas
-INNER JOIN clientes
-ON ventas.id_cliente = clientes.id_cliente;
-SELECT 
-ventas.id_venta,
-ventas.fecha_venta,
-clientes.nombre,
-productos.nombre_producto,
-ventas.cantidad,
-ventas.precio_unitario,
-ventas.cantidad * ventas.precio_unitario AS total_venta
-FROM ventas
-INNER JOIN clientes
-ON ventas.id_cliente = clientes.id_cliente
-INNER JOIN productos
-ON ventas.id_producto = productos.id_producto;
 SELECT
 v.id_venta,
 v.fecha_venta,
